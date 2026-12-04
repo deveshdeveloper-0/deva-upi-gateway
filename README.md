@@ -34,7 +34,7 @@ Compare billed and verified amounts, open an invoice or review a merchant’s pa
 
 ## Quick installation
 
-1. Download and extract the [SaaS repository ZIP](https://github.com/mynkdev-21/UPI-Gateway-saas/archive/refs/heads/main.zip). It includes the production PHP dependencies in `vendor/` and the compiled frontend in `public/build/`.
+1. Download and extract the [SaaS repository ZIP](https://github.com/deveshdeveloper-0/deva-upi-gateway.git). It includes the production PHP dependencies in `vendor/` and the compiled frontend in `public/build/`.
 2. Use PHP 8.2 or newer with the required extensions and create an empty MySQL or MariaDB database. Give the application’s database user permission to create and alter tables.
 3. Enable HTTPS and point the site’s document root at Laravel’s `public/` directory. Keep the project root and private storage outside the public web root.
 4. Open `/install` and complete the requirements check. The database step asks for a private setup token. Copy the 64 characters before the colon in `storage/installer-setup-token`, or run `php artisan installer:token` from the application directory.
@@ -495,8 +495,8 @@ upi-gateway/
 
 Need help? We provide free installation guidance for UPI Gateway users.
 
-- **[WhatsApp Installation Support](https://wa.me/916388401024)**
-- **[Open a GitHub issue](https://github.com/mynkdev-21/UPI-Gateway-saas/issues)**
+- **[WhatsApp Installation Support](https://wa.me/8573811823)**
+- **[Open a GitHub issue](https://github.com/deveshdeveloper-0/deva-upi-gateway.git)**
 
 When asking for help, share your hosting provider, PHP version, deployment type (main domain, subdomain, or subdirectory), and a screenshot of the error.
 
@@ -513,11 +513,11 @@ Your support, no matter how small, motivates me to keep building, maintaining, a
 Every contribution is genuinely appreciated. Thank you for being part of this journey!
 
 <p align="center">
-  <img src="./screenshots/donation_upi_qr.jpeg" width="200" alt="UPI Donation QR Code"/>
+  <img src="" width="200" alt="UPI Donation QR Code"/>
 </p>
 
 <p align="center">
-  <strong>UPI ID</strong> <code>6388401024@digikhata</code>
+  <strong>UPI ID</strong> <code>9519320427@ybl</code>
 </p>
 
 
@@ -542,16 +542,16 @@ See the [license text](LICENSE) for details.
 Have a question, collaboration idea, business inquiry, or technical discussion? Feel free to get in touch.
 
 <p align="center">
-  <a href="mailto:mayanksingh3132@gmail.com">
+  <a href="mailto:deveshkashyap835@gmail.com">
     <img src="https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
   </a>
-  <a href="https://linkedin.com/in/mynk-dev">
+  <a href="https://www.linkedin.com/in/devesh-kashyap-536611396/">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
-  <a href="https://t.me/mayankdeveloper">
+  <a href="https://t.me/deveshdeveloper">
     <img src="https://img.shields.io/badge/Telegram-Message-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"/>
   </a>
-  <a href="https://github.com/mynkdev-21">
+  <a href="https://github.com/deveshdeveloper-0">
     <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
   </a>
 </p>
@@ -560,12 +560,12 @@ Have a question, collaboration idea, business inquiry, or technical discussion? 
 
 | Platform | Details |
 |---|---|
-| <img src="docs/icons/mail.svg" width="18" height="18" alt=""/> Email | mayanksingh3132@gmail.com |
-| <img src="docs/icons/globe.svg" width="18" height="18" alt=""/> Portfolio | [mayankdeveloper.site](https://mayankdeveloper.site) |
-| <img src="docs/icons/briefcase.svg" width="18" height="18" alt=""/> LinkedIn | [linkedin.com/in/mynk-dev](https://linkedin.com/in/mynk-dev) |
+| <img src="docs/icons/mail.svg" width="18" height="18" alt=""/> Email | deveshkashyap835@gmail.com |
+| <img src="docs/icons/globe.svg" width="18" height="18" alt=""/> Portfolio | [deveshdeveloper.site](https://deveshdeveloper.site) |
+| <img src="docs/icons/briefcase.svg" width="18" height="18" alt=""/> LinkedIn | [linkedin.com/in/devesh-kashyap-536611396](https://www.linkedin.com/in/devesh-kashyap-536611396/) |
 | <img src="docs/icons/building.svg" width="18" height="18" alt=""/> Company | [amtechinfo.online](https://amtechinfo.online) |
-| <img src="docs/icons/plane.svg" width="18" height="18" alt=""/> Telegram | [@mayankdeveloper](https://t.me/mayankdeveloper) |
-| <img src="docs/icons/github.svg" width="18" height="18" alt=""/> GitHub | [@mynkdev-21](https://github.com/mynkdev-21) |
+| <img src="docs/icons/plane.svg" width="18" height="18" alt=""/> Telegram | [@deveshdeveloper](https://t.me/deveshdeveloper) |
+| <img src="docs/icons/github.svg" width="18" height="18" alt=""/> GitHub | [@deveshdeveloper-0](https://github.com/deveshdeveloper-0) |
 
 ---
 
